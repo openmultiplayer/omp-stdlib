@@ -949,7 +949,7 @@ native GetPlayerObjectModel(playerid, objectid);
  * <returns><b><c>1</c></b> regardless of if the object exists or not.</returns>
  */
 #if __namemax > 31
-	native bool:SetPlayerObjectNoCameraCollision(playerid, objectid);
+	native bool:SetPlayerObjectNoCameraCollision(playerid, objectid) = SetPlayerObjectNoCameraCol;
 #endif
 
 #if !defined LEGACY_SCRIPTING_API
@@ -1234,7 +1234,7 @@ native bool:GetPlayerObjectMovingTargetRot(playerid, objectid, &Float:rotationX,
  * <summary></summary>
  */
 #if __namemax > 31
-	native GetPlayerCameraTargetPlayerObject(playerid);
+	native GetPlayerCameraTargetPlayerObject(playerid) = GetPlayerCameraTargetPlayerObj;
 #endif
 
 #if !defined LEGACY_SCRIPTING_API
