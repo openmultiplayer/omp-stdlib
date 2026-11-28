@@ -1678,7 +1678,7 @@ native bool:HasGameText(playerid, style);
  *   or the player is not connected.
  * </returns>
  */
-native bool:GetGameText(playerid, style, message[], len = sizeof (message), time, remaining);
+native bool:GetGameText(playerid, style, message[], len = sizeof (message), &time, &remaining);
 
 /**
  * <library>omp_player</library>

@@ -555,7 +555,7 @@ native NPC_SetKeys(npcid, upAndDown, leftAndRight, keys);
 /**
  * <library>omp_npc</library>
  */
-native NPC_GetKeys(npcid, &upAnddown, &leftandRight, &keys);
+native NPC_GetKeys(npcid, &upAndDown, &leftAndRight, &keys);
 
 /**
  * <library>omp_npc</library>
