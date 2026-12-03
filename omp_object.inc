@@ -491,7 +491,7 @@ native bool:DestroyObject(objectid);
  * the x, y or z will not rotate the object. </remarks>
  * <returns>The time it will take for the object to move in milliseconds.</returns>
  */
-native bool:MoveObject(objectid, Float:targetX, Float:targetY, Float:targetZ, Float:speed, Float:rotationX = -1000.0, Float:rotationY = -1000.0, Float:rotationZ = -1000.0);
+native MoveObject(objectid, Float:targetX, Float:targetY, Float:targetZ, Float:speed, Float:rotationX = -1000.0, Float:rotationY = -1000.0, Float:rotationZ = -1000.0);
 
 /**
  * <library>omp_object</library>
@@ -1004,7 +1004,7 @@ native bool:DestroyPlayerObject(playerid, objectid);
  * <seealso name="CreatePlayerObject" />
  * <returns>The time it will take for the object to move in milliseconds.</returns>
  */
-native bool:MovePlayerObject(playerid, objectid, Float:targetX, Float:targetY, Float:targetZ, Float:speed, Float:rotationX = -1000.0, Float:rotationY = -1000.0, Float:rotationZ = -1000.0);
+native MovePlayerObject(playerid, objectid, Float:targetX, Float:targetY, Float:targetZ, Float:speed, Float:rotationX = -1000.0, Float:rotationY = -1000.0, Float:rotationZ = -1000.0);
 
 /**
  * <library>omp_object</library>
