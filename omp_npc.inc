@@ -278,33 +278,6 @@ native NPC_GetPos(npcid, &Float:x, &Float:y, &Float:z);
 
 /**
  * <library>omp_npc</library>
- * <summary>Sets the vehicle position of an NPC.</summary>
- * <param name="npcid">The ID of the NPC</param>
- * <param name="x">The X coordinate</param>
- * <param name="y">The Y coordinate</param>
- * <param name="z">The Z coordinate</param>
- * <returns>Returns true on success, false on failure.</returns>
- * <seealso name="NPC_GetVehiclePos" />
- * <seealso name="NPC_SetPos" />
- */
-native bool:NPC_SetVehiclePos(npcid, Float:x, Float:y, Float:z);
-
-/**
- * <library>omp_npc</library>
- * <summary>Gets the vehicle position of an NPC.</summary>
- * <param name="npcid">The ID of the NPC</param>
- * <param name="x">Variable to store the X coordinate in, passed by reference</param>
- * <param name="y">Variable to store the Y coordinate in, passed by reference</param>
- * <param name="z">Variable to store the Z coordinate in, passed by reference</param>
- * <remarks>The coordinates are zero when the NPC is not in a vehicle.</remarks>
- * <returns>Returns true on success, false on failure.</returns>
- * <seealso name="NPC_GetPos" />
- * <seealso name="NPC_GetVehicle" />
- */
-native bool:NPC_GetVehiclePos(npcid, &Float:x, &Float:y, &Float:z);
-
-/**
- * <library>omp_npc</library>
  */
 native NPC_SetRot(npcid, Float:x, Float:y, Float:z);
 
@@ -312,33 +285,6 @@ native NPC_SetRot(npcid, Float:x, Float:y, Float:z);
  * <library>omp_npc</library>
  */
 native NPC_GetRot(npcid, &Float:x, &Float:y, &Float:z);
-
-/**
- * <library>omp_npc</library>
- * <summary>Sets the vehicle rotation of an NPC as Euler angles.</summary>
- * <param name="npcid">The ID of the NPC</param>
- * <param name="x">The X rotation</param>
- * <param name="y">The Y rotation</param>
- * <param name="z">The Z rotation</param>
- * <returns>Returns true on success, false on failure.</returns>
- * <seealso name="NPC_GetVehicleRot" />
- * <seealso name="NPC_SetRot" />
- */
-native bool:NPC_SetVehicleRot(npcid, Float:x, Float:y, Float:z);
-
-/**
- * <library>omp_npc</library>
- * <summary>Gets the vehicle rotation of an NPC as Euler angles.</summary>
- * <param name="npcid">The ID of the NPC</param>
- * <param name="x">Variable to store the X rotation in, passed by reference</param>
- * <param name="y">Variable to store the Y rotation in, passed by reference</param>
- * <param name="z">Variable to store the Z rotation in, passed by reference</param>
- * <remarks>The angles are zero when the NPC is not in a vehicle.</remarks>
- * <returns>Returns true on success, false on failure.</returns>
- * <seealso name="NPC_GetRot" />
- * <seealso name="NPC_GetVehicle" />
- */
-native bool:NPC_GetVehicleRot(npcid, &Float:x, &Float:y, &Float:z);
 
 /**
  * <library>omp_npc</library>
@@ -609,7 +555,7 @@ native NPC_SetKeys(npcid, upAndDown, leftAndRight, keys);
 /**
  * <library>omp_npc</library>
  */
-native NPC_GetKeys(npcid, &upAnddown, &leftandRight, &keys);
+native NPC_GetKeys(npcid, &upAndDown, &leftAndRight, &keys);
 
 /**
  * <library>omp_npc</library>
@@ -892,6 +838,60 @@ native bool:NPC_UseVehicleSiren(npcid, bool:use = true);
  * <library>omp_npc</library>
  */
 native bool:NPC_IsVehicleSirenUsed(npcid);
+
+/**
+ * <library>omp_npc</library>
+ * <summary>Sets the vehicle position of an NPC.</summary>
+ * <param name="npcid">The ID of the NPC</param>
+ * <param name="x">The X coordinate</param>
+ * <param name="y">The Y coordinate</param>
+ * <param name="z">The Z coordinate</param>
+ * <returns>Returns true on success, false on failure.</returns>
+ * <seealso name="NPC_GetVehiclePos" />
+ * <seealso name="NPC_SetPos" />
+ */
+native bool:NPC_SetVehiclePos(npcid, Float:x, Float:y, Float:z);
+
+/**
+ * <library>omp_npc</library>
+ * <summary>Gets the vehicle position of an NPC.</summary>
+ * <param name="npcid">The ID of the NPC</param>
+ * <param name="x">Variable to store the X coordinate in, passed by reference</param>
+ * <param name="y">Variable to store the Y coordinate in, passed by reference</param>
+ * <param name="z">Variable to store the Z coordinate in, passed by reference</param>
+ * <remarks>The coordinates are zero when the NPC is not in a vehicle.</remarks>
+ * <returns>Returns true on success, false on failure.</returns>
+ * <seealso name="NPC_GetPos" />
+ * <seealso name="NPC_GetVehicle" />
+ */
+native bool:NPC_GetVehiclePos(npcid, &Float:x, &Float:y, &Float:z);
+
+/**
+ * <library>omp_npc</library>
+ * <summary>Sets the vehicle rotation of an NPC as Euler angles.</summary>
+ * <param name="npcid">The ID of the NPC</param>
+ * <param name="x">The X rotation</param>
+ * <param name="y">The Y rotation</param>
+ * <param name="z">The Z rotation</param>
+ * <returns>Returns true on success, false on failure.</returns>
+ * <seealso name="NPC_GetVehicleRot" />
+ * <seealso name="NPC_SetRot" />
+ */
+native bool:NPC_SetVehicleRot(npcid, Float:x, Float:y, Float:z);
+
+/**
+ * <library>omp_npc</library>
+ * <summary>Gets the vehicle rotation of an NPC as Euler angles.</summary>
+ * <param name="npcid">The ID of the NPC</param>
+ * <param name="x">Variable to store the X rotation in, passed by reference</param>
+ * <param name="y">Variable to store the Y rotation in, passed by reference</param>
+ * <param name="z">Variable to store the Z rotation in, passed by reference</param>
+ * <remarks>The angles are zero when the NPC is not in a vehicle.</remarks>
+ * <returns>Returns true on success, false on failure.</returns>
+ * <seealso name="NPC_GetRot" />
+ * <seealso name="NPC_GetVehicle" />
+ */
+native bool:NPC_GetVehicleRot(npcid, &Float:x, &Float:y, &Float:z);
 
 /**
  * <library>omp_npc</library>
