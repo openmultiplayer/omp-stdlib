@@ -1089,7 +1089,7 @@ native GetPlayerSkin(playerid);
  * <seealso name="SetPlayerArmour" />
  * <remarks>Health is obtained rounded to integers: set <b><c>50.15</c></b>, but get <b><c>50.0</c></b></remarks>
  * <remarks>If a player's health is set to <b><c>0</c></b> or a minus value, they will die instantly.</remarks>
- * <remarks>If a player's health is below <b><c>10</c></b> or above <b><c>98303</c></b>, their health
+ * <remarks>If a player's health is below <b><c>10</c></b> or above <b><c>32768</c></b>, their health
  * bar will flash. </remarks>
  * <returns>
  *   <b><c>1</c></b>: The function executed successfully.<br />
@@ -1678,7 +1678,7 @@ native bool:HasGameText(playerid, style);
  *   or the player is not connected.
  * </returns>
  */
-native bool:GetGameText(playerid, style, message[], len = sizeof (message), time, remaining);
+native bool:GetGameText(playerid, style, message[], len = sizeof (message), &time, &remaining);
 
 /**
  * <library>omp_player</library>

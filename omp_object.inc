@@ -491,7 +491,7 @@ native bool:DestroyObject(objectid);
  * the x, y or z will not rotate the object. </remarks>
  * <returns>The time it will take for the object to move in milliseconds.</returns>
  */
-native bool:MoveObject(objectid, Float:targetX, Float:targetY, Float:targetZ, Float:speed, Float:rotationX = -1000.0, Float:rotationY = -1000.0, Float:rotationZ = -1000.0);
+native MoveObject(objectid, Float:targetX, Float:targetY, Float:targetZ, Float:speed, Float:rotationX = -1000.0, Float:rotationY = -1000.0, Float:rotationZ = -1000.0);
 
 /**
  * <library>omp_object</library>
@@ -949,7 +949,7 @@ native GetPlayerObjectModel(playerid, objectid);
  * <returns><b><c>1</c></b> regardless of if the object exists or not.</returns>
  */
 #if __namemax > 31
-	native bool:SetPlayerObjectNoCameraCollision(playerid, objectid);
+	native bool:SetPlayerObjectNoCameraCollision(playerid, objectid) = SetPlayerObjectNoCameraCol;
 #endif
 
 #if !defined LEGACY_SCRIPTING_API
@@ -1004,7 +1004,7 @@ native bool:DestroyPlayerObject(playerid, objectid);
  * <seealso name="CreatePlayerObject" />
  * <returns>The time it will take for the object to move in milliseconds.</returns>
  */
-native bool:MovePlayerObject(playerid, objectid, Float:targetX, Float:targetY, Float:targetZ, Float:speed, Float:rotationX = -1000.0, Float:rotationY = -1000.0, Float:rotationZ = -1000.0);
+native MovePlayerObject(playerid, objectid, Float:targetX, Float:targetY, Float:targetZ, Float:speed, Float:rotationX = -1000.0, Float:rotationY = -1000.0, Float:rotationZ = -1000.0);
 
 /**
  * <library>omp_object</library>
@@ -1234,7 +1234,7 @@ native bool:GetPlayerObjectMovingTargetRot(playerid, objectid, &Float:rotationX,
  * <summary></summary>
  */
 #if __namemax > 31
-	native GetPlayerCameraTargetPlayerObject(playerid);
+	native GetPlayerCameraTargetPlayerObject(playerid) = GetPlayerCameraTargetPlayerObj;
 #endif
 
 #if !defined LEGACY_SCRIPTING_API
